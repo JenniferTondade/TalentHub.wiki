@@ -1,6 +1,6 @@
 <h1> # TalentHub - Marketplace para Freelancers </h1>
 
-**TalentHub** é uma plataforma inovadora que conecta freelancers talentosos a empresas e clientes em busca de serviços especializados. Com uma interface intuitiva, o TalentHub facilita a contratação de profissionais em diversas áreas, como design gráfico, desenvolvimento web, redação, marketing digital e muito mais.
+**TalentHub** é uma plataforma inovadora que conecta freelancers talentosos a empresas e clientes em busca de serviços especializados. Com uma interface intuitiva, o TalentHub facilita a contratação de profissionais em diversas áreas voltadas ao Desenvolvimento & Design; como design gráfico, desenvolvimento web, desenvolvimento mobile, produção audiovisual e muito mais.
 
 ## 📑 Funcionalidades Principais
 
